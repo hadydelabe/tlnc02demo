@@ -1,0 +1,24 @@
+----------------------------
+V1.0.4  zhukun 2023-03-30
+        1.update LFD so to V3.0.1.20230328.
+
+----------------------------
+V1.0.3  zhukun 2023-03-29
+        1.update LFD so.
+
+----------------------------
+V1.0.2  zhukun 2023-03-22
+        1.fix the delete function of database (DiskTemplates).
+        2.TEMPLATE(HOST) does not allow Spaces.
+        3.open is not allowed to open repeatedly.
+        4.the search time for 1000 features of the fingerprint module is changed to 10 seconds.
+
+----------------------------
+V1.0.1  zhukun 2023-03-02
+        1.implement basic functions such as:open, close, detect finger, capture, video.
+        2.added enroll, verify, search, remove, clear, upload, download and other functions of the lower computer and the upper computer.
+        3.fingerprint algorithm.
+        4.template and photo export capabilities.
+        5.algorithms and lower computer information.
+
+----------------------------

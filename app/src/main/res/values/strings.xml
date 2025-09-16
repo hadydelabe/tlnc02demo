@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">TLK1N_Demo</string>
+    <string name="text_log">Log</string>
+
+    <string name="text_template_Type">Template Type: </string>
+    <string name="text_user_id">Input User Id: </string>
+    <string name="text_buffer_id">Input Buffer Id: </string>
+
+    <string name="text_image_Type">Image Type: </string>
+
+
+    <string name="text_usb">USB</string>
+    <string name="text_lfd">LFD</string>
+    <string name="text_nfiq">NFIQ</string>
+
+
+    <string name="button_open">Open</string>
+    <string name="button_close">Close</string>
+    <string name="button_capture">Capture</string>
+    <string name="button_video_on">Stop</string>
+    <string name="button_video_off">Video</string>
+
+    <!--    <string name="button_device_sdk">SDK Version</string>-->
+
+    <string name="button_detect_finger">Detect Finger</string>
+
+
+    <string name="btn_search">Search</string>
+
+    <string name="btn_enroll">Enroll</string>
+    <string name="btn_verify">Verify</string>
+    <string name="btn_remove">Remove</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_db_show">DB Show</string>
+    <string name="btn_upload">Upload</string>
+    <string name="btn_capacity">Capacity</string>
+
+
+    <string name="btn_get_template_date">Get Template Data</string>
+    <string name="btn_get_image_date">Get Image Data</string>
+    <string name="btn_get_fir_date_2005">Get FIR Data(2005)</string>
+    <string name="btn_get_fir_date_2011">Get FIR Data(2011)</string>
+
+
+    <string name="btn_nfiq">NFIQ</string>
+    <string name="btn_minutae">MINUTAE</string>
+    <string name="btn_live_alg_version">LFD ALG VERSION</string>
+    <string name="btn_algorithm_version">ALG VERSION</string>
+    <string name="btn_device_version">DEVICE VERSION</string>
+
+
+    <string name="btn_sdk_version">SDK VERSION</string>
+
+
+</resources>
